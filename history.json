@@ -3,14 +3,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 429,
+      "latestValue": 418,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 188,
+      "latestValue": 180,
       "color": "#60a5fa",
       "points": []
     },
@@ -24,39 +24,39 @@
     {
       "repo": "machine-learning",
       "metric": "clones",
-      "latestValue": 70,
+      "latestValue": 69,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "machine-learning",
-      "metric": "uniques",
-      "latestValue": 39,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "machine-learning",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "clones",
-      "latestValue": 61,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
       "metric": "uniques",
       "latestValue": 38,
       "color": "#60a5fa",
       "points": []
     },
     {
+      "repo": "machine-learning",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "HelixCipher",
+      "metric": "clones",
+      "latestValue": 59,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "HelixCipher",
+      "metric": "uniques",
+      "latestValue": 37,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
       "repo": "HelixCipher",
       "metric": "downloads",
       "latestValue": 0,
@@ -66,14 +66,14 @@
     {
       "repo": "E-commerce-Conversion-Prediction",
       "metric": "clones",
-      "latestValue": 45,
+      "latestValue": 47,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "E-commerce-Conversion-Prediction",
       "metric": "uniques",
-      "latestValue": 37,
+      "latestValue": 39,
       "color": "#60a5fa",
       "points": []
     },
@@ -94,7 +94,7 @@
     {
       "repo": "pages",
       "metric": "uniques",
-      "latestValue": 17,
+      "latestValue": 18,
       "color": "#60a5fa",
       "points": []
     },
@@ -108,14 +108,14 @@
     {
       "repo": "digit-classifier-api",
       "metric": "clones",
-      "latestValue": 16,
+      "latestValue": 18,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "digit-classifier-api",
       "metric": "uniques",
-      "latestValue": 16,
+      "latestValue": 18,
       "color": "#60a5fa",
       "points": []
     },
@@ -131,14 +131,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 735,
+      "latestValue": 724,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 366,
+      "latestValue": 358,
       "color": "#60a5fa",
       "points": []
     },
@@ -151,57 +151,57 @@
     },
     {
       "repo": "machine-learning",
+      "metric": "clones",
+      "latestValue": 69,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "machine-learning",
+      "metric": "uniques",
+      "latestValue": 38,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "machine-learning",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "HelixCipher",
+      "metric": "clones",
+      "latestValue": 81,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "HelixCipher",
+      "metric": "uniques",
+      "latestValue": 57,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "HelixCipher",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "E-commerce-Conversion-Prediction",
       "metric": "clones",
       "latestValue": 70,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "machine-learning",
-      "metric": "uniques",
-      "latestValue": 39,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "machine-learning",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "clones",
-      "latestValue": 83,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "uniques",
-      "latestValue": 58,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "E-commerce-Conversion-Prediction",
-      "metric": "clones",
-      "latestValue": 68,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
       "repo": "E-commerce-Conversion-Prediction",
       "metric": "uniques",
-      "latestValue": 58,
+      "latestValue": 60,
       "color": "#60a5fa",
       "points": []
     },
@@ -222,7 +222,7 @@
     {
       "repo": "pages",
       "metric": "uniques",
-      "latestValue": 17,
+      "latestValue": 18,
       "color": "#60a5fa",
       "points": []
     },
@@ -236,14 +236,14 @@
     {
       "repo": "digit-classifier-api",
       "metric": "clones",
-      "latestValue": 16,
+      "latestValue": 18,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "digit-classifier-api",
       "metric": "uniques",
-      "latestValue": 16,
+      "latestValue": 18,
       "color": "#60a5fa",
       "points": []
     },
