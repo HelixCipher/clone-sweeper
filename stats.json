@@ -1,9 +1,9 @@
 {
   "owner": "HelixCipher",
   "totalRepos": 28,
-  "totalClones": 739,
-  "totalUniques": 428,
-  "totalCombined": 1167,
+  "totalClones": 740,
+  "totalUniques": 429,
+  "totalCombined": 1169,
   "downloads14d": 0,
   "downloadsTotal": 0,
   "repos": [
@@ -32,16 +32,16 @@
       "combined": 86
     },
     {
+      "name": "digit-classifier-api",
+      "clones": 22,
+      "uniques": 22,
+      "combined": 44
+    },
+    {
       "name": "pages",
       "clones": 19,
       "uniques": 18,
       "combined": 37
-    },
-    {
-      "name": "digit-classifier-api",
-      "clones": 18,
-      "uniques": 18,
-      "combined": 36
     }
   ]
 }

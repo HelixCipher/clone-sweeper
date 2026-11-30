@@ -85,6 +85,27 @@
       "points": []
     },
     {
+      "repo": "digit-classifier-api",
+      "metric": "clones",
+      "latestValue": 22,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "digit-classifier-api",
+      "metric": "uniques",
+      "latestValue": 22,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "digit-classifier-api",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
       "repo": "pages",
       "metric": "clones",
       "latestValue": 19,
@@ -100,27 +121,6 @@
     },
     {
       "repo": "pages",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "digit-classifier-api",
-      "metric": "clones",
-      "latestValue": 18,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "digit-classifier-api",
-      "metric": "uniques",
-      "latestValue": 18,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "digit-classifier-api",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -213,6 +213,27 @@
       "points": []
     },
     {
+      "repo": "digit-classifier-api",
+      "metric": "clones",
+      "latestValue": 22,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "digit-classifier-api",
+      "metric": "uniques",
+      "latestValue": 22,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "digit-classifier-api",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
       "repo": "pages",
       "metric": "clones",
       "latestValue": 19,
@@ -228,27 +249,6 @@
     },
     {
       "repo": "pages",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "digit-classifier-api",
-      "metric": "clones",
-      "latestValue": 18,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "digit-classifier-api",
-      "metric": "uniques",
-      "latestValue": 18,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "digit-classifier-api",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
