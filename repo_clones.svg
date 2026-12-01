@@ -18,7 +18,7 @@
   }
 </style>
 <text x="18" y="32" class="title card">GitHub repositories — HelixCipher</text>
-<text x="18" y="50" class="meta card">Generated: 2026-11-30T10:51:25.168950Z · Mode: Public repos only · Repos: 28 · Clones: 740 · Downloads: 0</text>
+<text x="18" y="50" class="meta card">Generated: 2026-12-01T18:22:09.784850Z · Mode: Public repos only · Repos: 28 · Clones: 750 · Downloads: 0</text>
 <rect x="18" y="30" width="2001" height="812" rx="8" class="row-even"/>
 <rect x="18" y="30" width="2001" height="812" class="table-border"/>
 
@@ -71,37 +71,37 @@
   
     
     
-      <text x="1143" y="74" class="td card">27</text>
+      <text x="1143" y="74" class="td card">0</text>
     
   
     
     
-      <text x="1207" y="74" class="td card">32</text>
+      <text x="1207" y="74" class="td card">0</text>
     
   
     
     
-      <text x="1271" y="74" class="td card">27</text>
+      <text x="1271" y="74" class="td card">0</text>
     
   
     
     
-      <text x="1335" y="74" class="td card">87</text>
+      <text x="1335" y="74" class="td card">0</text>
     
   
     
     
-      <text x="1425" y="74" class="td card">2026-11-30 10:48:04</text>
+      <text x="1425" y="74" class="td card">2026-12-01 18:11:38</text>
     
   
     
     
-      <text x="1587" y="74" class="td card">6</text>
+      <text x="1587" y="74" class="td card">16</text>
     
   
     
     
-      <text x="1685" y="74" class="td card">6</text>
+      <text x="1685" y="74" class="td card">12</text>
     
   
     
@@ -120,58 +120,55 @@
   
     
     
-      <text x="30" y="100" class="td card">clone-sweeper</text>
+      <text x="30" y="100" class="td card">LeakPro</text>
     
   
     
     
       
       
-        <text x="394" y="98" class="td card">Clone Sweeper is an automated GitHub repository analytics</text>
-        
-          <text x="394" y="112" class="td card">tool that collects clone traffic data.</text>
-        
+        <text x="394" y="100" class="muted card">-</text>
       
     
   
     
     
-      <text x="1002" y="100" class="td card">TypeScript</text>
+      <text x="1002" y="100" class="td card">Python</text>
     
   
     
     
-      <text x="1143" y="100" class="td card">0</text>
+      <text x="1143" y="100" class="td card">27</text>
     
   
     
     
-      <text x="1207" y="100" class="td card">0</text>
+      <text x="1207" y="100" class="td card">32</text>
     
   
     
     
-      <text x="1271" y="100" class="td card">0</text>
+      <text x="1271" y="100" class="td card">27</text>
     
   
     
     
-      <text x="1335" y="100" class="td card">0</text>
+      <text x="1335" y="100" class="td card">93</text>
     
   
     
     
-      <text x="1425" y="100" class="td card">2026-11-30 10:50:43</text>
+      <text x="1425" y="100" class="td card">2026-12-01 15:44:29</text>
     
   
     
     
-      <text x="1587" y="100" class="td card">418</text>
+      <text x="1587" y="100" class="td card">16</text>
     
   
     
     
-      <text x="1685" y="100" class="td card">180</text>
+      <text x="1685" y="100" class="td card">12</text>
     
   
     
@@ -190,23 +187,23 @@
   
     
     
-      <text x="30" y="126" class="td card">machine-learning</text>
+      <text x="30" y="126" class="td card">clone-sweeper</text>
     
   
     
     
       
       
-        <text x="394" y="124" class="td card">A curated collection of machine learning projects covering</text>
+        <text x="394" y="124" class="td card">Clone Sweeper is an automated GitHub repository analytics</text>
         
-          <text x="394" y="138" class="td card">various domains including computer vision, predictive model…</text>
+          <text x="394" y="138" class="td card">tool that collects clone traffic data.</text>
         
       
     
   
     
     
-      <text x="1002" y="126" class="td card"></text>
+      <text x="1002" y="126" class="td card">TypeScript</text>
     
   
     
@@ -231,17 +228,17 @@
   
     
     
-      <text x="1425" y="126" class="td card">2026-11-20 17:18:49</text>
+      <text x="1425" y="126" class="td card">2026-11-30 10:51:28</text>
     
   
     
     
-      <text x="1587" y="126" class="td card">69</text>
+      <text x="1587" y="126" class="td card">450</text>
     
   
     
     
-      <text x="1685" y="126" class="td card">38</text>
+      <text x="1685" y="126" class="td card">204</text>
     
   
     
@@ -260,23 +257,23 @@
   
     
     
-      <text x="30" y="152" class="td card">E-commerce-Conversion-Prediction</text>
+      <text x="30" y="152" class="td card">machine-learning</text>
     
   
     
     
       
       
-        <text x="394" y="150" class="td card">A guided walkthrough of the development of an AI model that</text>
+        <text x="394" y="150" class="td card">A curated collection of machine learning projects covering</text>
         
-          <text x="394" y="164" class="td card">aims to predict whether a visitor session on an e-commerce …</text>
+          <text x="394" y="164" class="td card">various domains including computer vision, predictive model…</text>
         
       
     
   
     
     
-      <text x="1002" y="152" class="td card">Jupyter Notebook</text>
+      <text x="1002" y="152" class="td card"></text>
     
   
     
@@ -301,17 +298,17 @@
   
     
     
-      <text x="1425" y="152" class="td card">2026-11-20 17:14:29</text>
+      <text x="1425" y="152" class="td card">2026-11-20 17:18:49</text>
     
   
     
     
-      <text x="1587" y="152" class="td card">47</text>
+      <text x="1587" y="152" class="td card">66</text>
     
   
     
     
-      <text x="1685" y="152" class="td card">39</text>
+      <text x="1685" y="152" class="td card">37</text>
     
   
     
@@ -330,20 +327,23 @@
   
     
     
-      <text x="30" y="178" class="td card">HelixCipher</text>
+      <text x="30" y="178" class="td card">E-commerce-Conversion-Prediction</text>
     
   
     
     
       
       
-        <text x="394" y="178" class="muted card">-</text>
+        <text x="394" y="176" class="td card">A guided walkthrough of the development of an AI model that</text>
+        
+          <text x="394" y="190" class="td card">aims to predict whether a visitor session on an e-commerce …</text>
+        
       
     
   
     
     
-      <text x="1002" y="178" class="td card"></text>
+      <text x="1002" y="178" class="td card">Jupyter Notebook</text>
     
   
     
@@ -368,17 +368,17 @@
   
     
     
-      <text x="1425" y="178" class="td card">2026-11-16 07:17:51</text>
+      <text x="1425" y="178" class="td card">2026-11-20 17:14:29</text>
     
   
     
     
-      <text x="1587" y="178" class="td card">59</text>
+      <text x="1587" y="178" class="td card">47</text>
     
   
     
     
-      <text x="1685" y="178" class="td card">37</text>
+      <text x="1685" y="178" class="td card">39</text>
     
   
     
@@ -397,23 +397,20 @@
   
     
     
-      <text x="30" y="204" class="td card">cybersecurity</text>
+      <text x="30" y="204" class="td card">HelixCipher</text>
     
   
     
     
       
       
-        <text x="394" y="202" class="td card">A curated collection of cybersecurity projects covering</text>
-        
-          <text x="394" y="216" class="td card">operational security, defense evasion, steganography, netwo…</text>
-        
+        <text x="394" y="204" class="muted card">-</text>
       
     
   
     
     
-      <text x="1002" y="204" class="td card">Jupyter Notebook</text>
+      <text x="1002" y="204" class="td card"></text>
     
   
     
@@ -438,7 +435,7 @@
   
     
     
-      <text x="1425" y="204" class="td card">2026-11-16 02:35:30</text>
+      <text x="1425" y="204" class="td card">2026-11-16 07:17:51</text>
     
   
     
@@ -448,7 +445,7 @@
   
     
     
-      <text x="1685" y="204" class="td card">11</text>
+      <text x="1685" y="204" class="td card">13</text>
     
   
     
@@ -467,16 +464,16 @@
   
     
     
-      <text x="30" y="230" class="td card">malware-detection</text>
+      <text x="30" y="230" class="td card">cybersecurity</text>
     
   
     
     
       
       
-        <text x="394" y="228" class="td card">Unsupervised malware detection: anomaly scoring trained on</text>
+        <text x="394" y="228" class="td card">A curated collection of cybersecurity projects covering</text>
         
-          <text x="394" y="242" class="td card">benign software only (autoencoder + frozen DINOv2/Mahalanob…</text>
+          <text x="394" y="242" class="td card">operational security, defense evasion, steganography, netwo…</text>
         
       
     
@@ -508,7 +505,7 @@
   
     
     
-      <text x="1425" y="230" class="td card">2026-11-03 11:12:38</text>
+      <text x="1425" y="230" class="td card">2026-11-16 02:35:30</text>
     
   
     
@@ -518,7 +515,7 @@
   
     
     
-      <text x="1685" y="230" class="td card">4</text>
+      <text x="1685" y="230" class="td card">3</text>
     
   
     
@@ -537,16 +534,16 @@
   
     
     
-      <text x="30" y="256" class="td card">digiti-signum</text>
+      <text x="30" y="256" class="td card">malware-detection</text>
     
   
     
     
       
       
-        <text x="394" y="254" class="td card">An scientific research project that explores classical and</text>
+        <text x="394" y="254" class="td card">Unsupervised malware detection: anomaly scoring trained on</text>
         
-          <text x="394" y="268" class="td card">forensic fingerprint matching techniques using the SOCOFing…</text>
+          <text x="394" y="268" class="td card">benign software only (autoencoder + frozen DINOv2/Mahalanob…</text>
         
       
     
@@ -578,17 +575,17 @@
   
     
     
-      <text x="1425" y="256" class="td card">2026-11-02 03:51:51</text>
+      <text x="1425" y="256" class="td card">2026-11-03 11:12:38</text>
     
   
     
     
-      <text x="1587" y="256" class="td card">7</text>
+      <text x="1587" y="256" class="td card">5</text>
     
   
     
     
-      <text x="1685" y="256" class="td card">6</text>
+      <text x="1685" y="256" class="td card">5</text>
     
   
     
@@ -607,20 +604,23 @@
   
     
     
-      <text x="30" y="282" class="td card">LeakPro</text>
+      <text x="30" y="282" class="td card">digiti-signum</text>
     
   
     
     
       
       
-        <text x="394" y="282" class="muted card">-</text>
+        <text x="394" y="280" class="td card">An scientific research project that explores classical and</text>
+        
+          <text x="394" y="294" class="td card">forensic fingerprint matching techniques using the SOCOFing…</text>
+        
       
     
   
     
     
-      <text x="1002" y="282" class="td card">Python</text>
+      <text x="1002" y="282" class="td card">Jupyter Notebook</text>
     
   
     
@@ -645,7 +645,7 @@
   
     
     
-      <text x="1425" y="282" class="td card">2026-10-23 15:26:05</text>
+      <text x="1425" y="282" class="td card">2026-11-02 03:51:51</text>
     
   
     
@@ -790,12 +790,12 @@
   
     
     
-      <text x="1587" y="334" class="td card">5</text>
+      <text x="1587" y="334" class="td card">4</text>
     
   
     
     
-      <text x="1685" y="334" class="td card">5</text>
+      <text x="1685" y="334" class="td card">4</text>
     
   
     
@@ -860,12 +860,12 @@
   
     
     
-      <text x="1587" y="360" class="td card">2</text>
+      <text x="1587" y="360" class="td card">5</text>
     
   
     
     
-      <text x="1685" y="360" class="td card">2</text>
+      <text x="1685" y="360" class="td card">4</text>
     
   
     
@@ -1000,12 +1000,12 @@
   
     
     
-      <text x="1587" y="412" class="td card">6</text>
+      <text x="1587" y="412" class="td card">4</text>
     
   
     
     
-      <text x="1685" y="412" class="td card">4</text>
+      <text x="1685" y="412" class="td card">3</text>
     
   
     
@@ -1140,12 +1140,12 @@
   
     
     
-      <text x="1587" y="464" class="td card">17</text>
+      <text x="1587" y="464" class="td card">20</text>
     
   
     
     
-      <text x="1685" y="464" class="td card">16</text>
+      <text x="1685" y="464" class="td card">19</text>
     
   
     
@@ -1280,12 +1280,12 @@
   
     
     
-      <text x="1587" y="516" class="td card">6</text>
+      <text x="1587" y="516" class="td card">8</text>
     
   
     
     
-      <text x="1685" y="516" class="td card">5</text>
+      <text x="1685" y="516" class="td card">7</text>
     
   
     
@@ -1350,12 +1350,12 @@
   
     
     
-      <text x="1587" y="542" class="td card">1</text>
+      <text x="1587" y="542" class="td card">2</text>
     
   
     
     
-      <text x="1685" y="542" class="td card">1</text>
+      <text x="1685" y="542" class="td card">2</text>
     
   
     
@@ -1420,12 +1420,12 @@
   
     
     
-      <text x="1587" y="568" class="td card">3</text>
+      <text x="1587" y="568" class="td card">5</text>
     
   
     
     
-      <text x="1685" y="568" class="td card">3</text>
+      <text x="1685" y="568" class="td card">5</text>
     
   
     
@@ -1490,12 +1490,12 @@
   
     
     
-      <text x="1587" y="594" class="td card">19</text>
+      <text x="1587" y="594" class="td card">22</text>
     
   
     
     
-      <text x="1685" y="594" class="td card">18</text>
+      <text x="1685" y="594" class="td card">21</text>
     
   
     
@@ -1560,12 +1560,12 @@
   
     
     
-      <text x="1587" y="620" class="td card">2</text>
+      <text x="1587" y="620" class="td card">3</text>
     
   
     
     
-      <text x="1685" y="620" class="td card">2</text>
+      <text x="1685" y="620" class="td card">3</text>
     
   
     
@@ -1700,12 +1700,12 @@
   
     
     
-      <text x="1587" y="672" class="td card">22</text>
+      <text x="1587" y="672" class="td card">27</text>
     
   
     
     
-      <text x="1685" y="672" class="td card">22</text>
+      <text x="1685" y="672" class="td card">27</text>
     
   
     
@@ -1770,12 +1770,12 @@
   
     
     
-      <text x="1587" y="698" class="td card">4</text>
+      <text x="1587" y="698" class="td card">2</text>
     
   
     
     
-      <text x="1685" y="698" class="td card">4</text>
+      <text x="1685" y="698" class="td card">2</text>
     
   
     
@@ -1840,12 +1840,12 @@
   
     
     
-      <text x="1587" y="724" class="td card">1</text>
+      <text x="1587" y="724" class="td card">2</text>
     
   
     
     
-      <text x="1685" y="724" class="td card">1</text>
+      <text x="1685" y="724" class="td card">2</text>
     
   
     

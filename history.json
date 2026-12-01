@@ -3,14 +3,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 418,
+      "latestValue": 450,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 180,
+      "latestValue": 204,
       "color": "#60a5fa",
       "points": []
     },
@@ -24,40 +24,19 @@
     {
       "repo": "machine-learning",
       "metric": "clones",
-      "latestValue": 69,
+      "latestValue": 66,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "machine-learning",
-      "metric": "uniques",
-      "latestValue": 38,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "machine-learning",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "clones",
-      "latestValue": 59,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
       "metric": "uniques",
       "latestValue": 37,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "HelixCipher",
+      "repo": "machine-learning",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -87,14 +66,14 @@
     {
       "repo": "digit-classifier-api",
       "metric": "clones",
-      "latestValue": 22,
+      "latestValue": 27,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "digit-classifier-api",
       "metric": "uniques",
-      "latestValue": 22,
+      "latestValue": 27,
       "color": "#60a5fa",
       "points": []
     },
@@ -108,19 +87,40 @@
     {
       "repo": "pages",
       "metric": "clones",
-      "latestValue": 19,
+      "latestValue": 22,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "pages",
       "metric": "uniques",
-      "latestValue": 18,
+      "latestValue": 21,
       "color": "#60a5fa",
       "points": []
     },
     {
       "repo": "pages",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "mouse-jiggler",
+      "metric": "clones",
+      "latestValue": 20,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "mouse-jiggler",
+      "metric": "uniques",
+      "latestValue": 19,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "mouse-jiggler",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -131,14 +131,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 724,
+      "latestValue": 756,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 358,
+      "latestValue": 382,
       "color": "#60a5fa",
       "points": []
     },
@@ -152,40 +152,19 @@
     {
       "repo": "machine-learning",
       "metric": "clones",
-      "latestValue": 69,
+      "latestValue": 66,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "machine-learning",
       "metric": "uniques",
-      "latestValue": 38,
+      "latestValue": 37,
       "color": "#60a5fa",
       "points": []
     },
     {
       "repo": "machine-learning",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "clones",
-      "latestValue": 81,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "uniques",
-      "latestValue": 57,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -215,14 +194,14 @@
     {
       "repo": "digit-classifier-api",
       "metric": "clones",
-      "latestValue": 22,
+      "latestValue": 27,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "digit-classifier-api",
       "metric": "uniques",
-      "latestValue": 22,
+      "latestValue": 27,
       "color": "#60a5fa",
       "points": []
     },
@@ -236,14 +215,14 @@
     {
       "repo": "pages",
       "metric": "clones",
-      "latestValue": 19,
+      "latestValue": 22,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "pages",
       "metric": "uniques",
-      "latestValue": 18,
+      "latestValue": 21,
       "color": "#60a5fa",
       "points": []
     },
@@ -253,8 +232,29 @@
       "latestValue": 0,
       "color": "#f59e0b",
       "points": []
+    },
+    {
+      "repo": "mouse-jiggler",
+      "metric": "clones",
+      "latestValue": 20,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "mouse-jiggler",
+      "metric": "uniques",
+      "latestValue": 19,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "mouse-jiggler",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
     }
   ],
-  "monthRange": "2026-11 \u2192 2026-11",
+  "monthRange": "2026-12 \u2192 2026-12",
   "yearRange": "2026 \u2192 2026"
 }
