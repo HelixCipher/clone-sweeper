@@ -22,7 +22,7 @@
 
 <rect x="0" y="0" width="820" height="612" rx="12" fill="transparent"/>
 <text x="18" y="34" class="title card">GitHub repos — HelixCipher</text>
-<text x="18" y="54" class="meta card">Repos: 28 · Clones: 977 · Uniques: 499 · Combined: 1476 · Downloads (14d): 0 · Downloads (total): 0 · Public repos only</text>
+<text x="18" y="54" class="meta card">Repos: 28 · Clones: 1200 · Uniques: 539 · Combined: 1739 · Downloads (14d): 0 · Downloads (total): 0 · Public repos only</text>
 
 <!-- LEGEND: colored squares + labels -->
 <g id="legend">
@@ -45,17 +45,17 @@
   <!-- CLONES bar (top) -->
   <rect x="280" y="116" width="440" height="18" class="bar-bg"/>
   <rect x="280" y="116" width="440" height="18" class="bar-clone"/>
-  <text x="732" y="128" class="count card">453</text>
+  <text x="732" y="128" class="count card">473</text>
 
   <!-- UNIQUES bar (middle) -->
   <rect x="280" y="142" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="142" width="202" height="18" class="bar-uniq"/>
-  <text x="732" y="154" class="count-small card">208</text>
+  <rect x="280" y="142" width="207" height="18" class="bar-uniq"/>
+  <text x="732" y="154" class="count-small card">223</text>
 
   <!-- COMBINED bar (bottom) -->
   <rect x="280" y="168" width="440" height="18" class="bar-bg"/>
   <rect x="280" y="168" width="440" height="18" class="bar-comb"/>
-  <text x="732" y="180" class="count card">661</text>
+  <text x="732" y="180" class="count card">696</text>
 
   
   <!-- repository label -->
@@ -63,18 +63,18 @@
 
   <!-- CLONES bar (top) -->
   <rect x="280" y="198" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="198" width="119" height="18" class="bar-clone"/>
-  <text x="732" y="210" class="count card">123</text>
+  <rect x="280" y="198" width="201" height="18" class="bar-clone"/>
+  <text x="732" y="210" class="count card">217</text>
 
   <!-- UNIQUES bar (middle) -->
   <rect x="280" y="224" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="224" width="29" height="18" class="bar-uniq"/>
-  <text x="732" y="236" class="count-small card">30</text>
+  <rect x="280" y="224" width="32" height="18" class="bar-uniq"/>
+  <text x="732" y="236" class="count-small card">35</text>
 
   <!-- COMBINED bar (bottom) -->
   <rect x="280" y="250" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="250" width="101" height="18" class="bar-comb"/>
-  <text x="732" y="262" class="count card">153</text>
+  <rect x="280" y="250" width="159" height="18" class="bar-comb"/>
+  <text x="732" y="262" class="count card">252</text>
 
   
   <!-- repository label -->
@@ -82,18 +82,18 @@
 
   <!-- CLONES bar (top) -->
   <rect x="280" y="280" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="280" width="119" height="18" class="bar-clone"/>
-  <text x="732" y="292" class="count card">123</text>
+  <rect x="280" y="280" width="201" height="18" class="bar-clone"/>
+  <text x="732" y="292" class="count card">217</text>
 
   <!-- UNIQUES bar (middle) -->
   <rect x="280" y="306" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="306" width="29" height="18" class="bar-uniq"/>
-  <text x="732" y="318" class="count-small card">30</text>
+  <rect x="280" y="306" width="32" height="18" class="bar-uniq"/>
+  <text x="732" y="318" class="count-small card">35</text>
 
   <!-- COMBINED bar (bottom) -->
   <rect x="280" y="332" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="332" width="101" height="18" class="bar-comb"/>
-  <text x="732" y="344" class="count card">153</text>
+  <rect x="280" y="332" width="159" height="18" class="bar-comb"/>
+  <text x="732" y="344" class="count card">252</text>
 
   
   <!-- repository label -->
@@ -101,17 +101,17 @@
 
   <!-- CLONES bar (top) -->
   <rect x="280" y="362" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="362" width="66" height="18" class="bar-clone"/>
+  <rect x="280" y="362" width="63" height="18" class="bar-clone"/>
   <text x="732" y="374" class="count card">68</text>
 
   <!-- UNIQUES bar (middle) -->
   <rect x="280" y="388" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="388" width="37" height="18" class="bar-uniq"/>
+  <rect x="280" y="388" width="36" height="18" class="bar-uniq"/>
   <text x="732" y="400" class="count-small card">39</text>
 
   <!-- COMBINED bar (bottom) -->
   <rect x="280" y="414" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="414" width="71" height="18" class="bar-comb"/>
+  <rect x="280" y="414" width="67" height="18" class="bar-comb"/>
   <text x="732" y="426" class="count card">107</text>
 
   
@@ -121,36 +121,36 @@
   <!-- CLONES bar (top) -->
   <rect x="280" y="444" width="440" height="18" class="bar-bg"/>
   <rect x="280" y="444" width="46" height="18" class="bar-clone"/>
-  <text x="732" y="456" class="count card">48</text>
+  <text x="732" y="456" class="count card">50</text>
 
   <!-- UNIQUES bar (middle) -->
   <rect x="280" y="470" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="470" width="38" height="18" class="bar-uniq"/>
-  <text x="732" y="482" class="count-small card">40</text>
+  <rect x="280" y="470" width="39" height="18" class="bar-uniq"/>
+  <text x="732" y="482" class="count-small card">42</text>
 
   <!-- COMBINED bar (bottom) -->
   <rect x="280" y="496" width="440" height="18" class="bar-bg"/>
   <rect x="280" y="496" width="58" height="18" class="bar-comb"/>
-  <text x="732" y="508" class="count card">88</text>
+  <text x="732" y="508" class="count card">92</text>
 
   
   <!-- repository label -->
-  <text x="18" y="512" class="label card">digit-classifier-api</text>
+  <text x="18" y="512" class="label card">mouse-jiggler</text>
 
   <!-- CLONES bar (top) -->
   <rect x="280" y="526" width="440" height="18" class="bar-bg"/>
   <rect x="280" y="526" width="26" height="18" class="bar-clone"/>
-  <text x="732" y="538" class="count card">27</text>
+  <text x="732" y="538" class="count card">29</text>
 
   <!-- UNIQUES bar (middle) -->
   <rect x="280" y="552" width="440" height="18" class="bar-bg"/>
-  <rect x="280" y="552" width="26" height="18" class="bar-uniq"/>
+  <rect x="280" y="552" width="25" height="18" class="bar-uniq"/>
   <text x="732" y="564" class="count-small card">27</text>
 
   <!-- COMBINED bar (bottom) -->
   <rect x="280" y="578" width="440" height="18" class="bar-bg"/>
   <rect x="280" y="578" width="35" height="18" class="bar-comb"/>
-  <text x="732" y="590" class="count card">54</text>
+  <text x="732" y="590" class="count card">56</text>
 
 
 </svg>
