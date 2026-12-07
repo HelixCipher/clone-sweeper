@@ -3,14 +3,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 486,
+      "latestValue": 460,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 230,
+      "latestValue": 216,
       "color": "#60a5fa",
       "points": []
     },
@@ -66,14 +66,14 @@
     {
       "repo": "HelixCipher",
       "metric": "clones",
-      "latestValue": 40,
+      "latestValue": 41,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "HelixCipher",
       "metric": "uniques",
-      "latestValue": 31,
+      "latestValue": 32,
       "color": "#60a5fa",
       "points": []
     },
@@ -87,40 +87,40 @@
     {
       "repo": "mouse-jiggler",
       "metric": "clones",
-      "latestValue": 28,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "mouse-jiggler",
-      "metric": "uniques",
-      "latestValue": 25,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "mouse-jiggler",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "E-commerce-Conversion-Prediction",
-      "metric": "clones",
-      "latestValue": 26,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "E-commerce-Conversion-Prediction",
-      "metric": "uniques",
       "latestValue": 24,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "mouse-jiggler",
+      "metric": "uniques",
+      "latestValue": 21,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "E-commerce-Conversion-Prediction",
+      "repo": "mouse-jiggler",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "pages",
+      "metric": "clones",
+      "latestValue": 22,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "pages",
+      "metric": "uniques",
+      "latestValue": 22,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "pages",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -131,14 +131,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 792,
+      "latestValue": 766,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 408,
+      "latestValue": 394,
       "color": "#60a5fa",
       "points": []
     },
@@ -194,14 +194,14 @@
     {
       "repo": "HelixCipher",
       "metric": "clones",
-      "latestValue": 62,
+      "latestValue": 63,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "HelixCipher",
       "metric": "uniques",
-      "latestValue": 51,
+      "latestValue": 52,
       "color": "#60a5fa",
       "points": []
     },
@@ -215,14 +215,14 @@
     {
       "repo": "mouse-jiggler",
       "metric": "clones",
-      "latestValue": 28,
+      "latestValue": 24,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "mouse-jiggler",
       "metric": "uniques",
-      "latestValue": 25,
+      "latestValue": 21,
       "color": "#60a5fa",
       "points": []
     },
@@ -234,27 +234,27 @@
       "points": []
     },
     {
-      "repo": "E-commerce-Conversion-Prediction",
+      "repo": "pages",
       "metric": "clones",
-      "latestValue": 49,
+      "latestValue": 22,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "E-commerce-Conversion-Prediction",
+      "repo": "pages",
       "metric": "uniques",
-      "latestValue": 45,
+      "latestValue": 22,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "E-commerce-Conversion-Prediction",
+      "repo": "pages",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
       "points": []
     }
   ],
-  "monthRange": "2026-01 \u2192 2026-12",
+  "monthRange": "2026-12 \u2192 2026-12",
   "yearRange": "2026 \u2192 2026"
 }
