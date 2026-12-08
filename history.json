@@ -3,14 +3,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 460,
+      "latestValue": 428,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 216,
+      "latestValue": 204,
       "color": "#60a5fa",
       "points": []
     },
@@ -87,14 +87,14 @@
     {
       "repo": "mouse-jiggler",
       "metric": "clones",
-      "latestValue": 24,
+      "latestValue": 25,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "mouse-jiggler",
       "metric": "uniques",
-      "latestValue": 21,
+      "latestValue": 22,
       "color": "#60a5fa",
       "points": []
     },
@@ -131,14 +131,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 766,
+      "latestValue": 734,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 394,
+      "latestValue": 382,
       "color": "#60a5fa",
       "points": []
     },
@@ -215,14 +215,14 @@
     {
       "repo": "mouse-jiggler",
       "metric": "clones",
-      "latestValue": 24,
+      "latestValue": 25,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "mouse-jiggler",
       "metric": "uniques",
-      "latestValue": 21,
+      "latestValue": 22,
       "color": "#60a5fa",
       "points": []
     },
