@@ -3,14 +3,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 428,
+      "latestValue": 384,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 204,
+      "latestValue": 181,
       "color": "#60a5fa",
       "points": []
     },
@@ -24,14 +24,14 @@
     {
       "repo": "LeakPro",
       "metric": "clones",
-      "latestValue": 218,
+      "latestValue": 217,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "LeakPro",
       "metric": "uniques",
-      "latestValue": 36,
+      "latestValue": 35,
       "color": "#60a5fa",
       "points": []
     },
@@ -45,14 +45,14 @@
     {
       "repo": "LeakPro",
       "metric": "clones",
-      "latestValue": 218,
+      "latestValue": 217,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "LeakPro",
       "metric": "uniques",
-      "latestValue": 36,
+      "latestValue": 35,
       "color": "#60a5fa",
       "points": []
     },
@@ -66,14 +66,14 @@
     {
       "repo": "HelixCipher",
       "metric": "clones",
-      "latestValue": 41,
+      "latestValue": 39,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "HelixCipher",
       "metric": "uniques",
-      "latestValue": 32,
+      "latestValue": 30,
       "color": "#60a5fa",
       "points": []
     },
@@ -87,14 +87,14 @@
     {
       "repo": "mouse-jiggler",
       "metric": "clones",
-      "latestValue": 25,
+      "latestValue": 24,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "mouse-jiggler",
       "metric": "uniques",
-      "latestValue": 22,
+      "latestValue": 21,
       "color": "#60a5fa",
       "points": []
     },
@@ -108,14 +108,14 @@
     {
       "repo": "pages",
       "metric": "clones",
-      "latestValue": 22,
+      "latestValue": 23,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "pages",
       "metric": "uniques",
-      "latestValue": 22,
+      "latestValue": 23,
       "color": "#60a5fa",
       "points": []
     },
@@ -131,14 +131,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 734,
+      "latestValue": 690,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 382,
+      "latestValue": 359,
       "color": "#60a5fa",
       "points": []
     },
@@ -152,14 +152,14 @@
     {
       "repo": "LeakPro",
       "metric": "clones",
-      "latestValue": 218,
+      "latestValue": 217,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "LeakPro",
       "metric": "uniques",
-      "latestValue": 36,
+      "latestValue": 35,
       "color": "#60a5fa",
       "points": []
     },
@@ -173,14 +173,14 @@
     {
       "repo": "LeakPro",
       "metric": "clones",
-      "latestValue": 218,
+      "latestValue": 217,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "LeakPro",
       "metric": "uniques",
-      "latestValue": 36,
+      "latestValue": 35,
       "color": "#60a5fa",
       "points": []
     },
@@ -194,14 +194,14 @@
     {
       "repo": "HelixCipher",
       "metric": "clones",
-      "latestValue": 63,
+      "latestValue": 61,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "HelixCipher",
       "metric": "uniques",
-      "latestValue": 52,
+      "latestValue": 50,
       "color": "#60a5fa",
       "points": []
     },
@@ -215,14 +215,14 @@
     {
       "repo": "mouse-jiggler",
       "metric": "clones",
-      "latestValue": 25,
+      "latestValue": 24,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "mouse-jiggler",
       "metric": "uniques",
-      "latestValue": 22,
+      "latestValue": 21,
       "color": "#60a5fa",
       "points": []
     },
@@ -236,14 +236,14 @@
     {
       "repo": "pages",
       "metric": "clones",
-      "latestValue": 22,
+      "latestValue": 23,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "pages",
       "metric": "uniques",
-      "latestValue": 22,
+      "latestValue": 23,
       "color": "#60a5fa",
       "points": []
     },
