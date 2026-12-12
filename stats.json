@@ -1,17 +1,17 @@
 {
   "owner": "HelixCipher",
   "totalRepos": 28,
-  "totalClones": 1057,
-  "totalUniques": 468,
-  "totalCombined": 1525,
+  "totalClones": 1026,
+  "totalUniques": 457,
+  "totalCombined": 1483,
   "downloads14d": 0,
   "downloadsTotal": 0,
   "repos": [
     {
       "name": "clone-sweeper",
-      "clones": 389,
-      "uniques": 182,
-      "combined": 571
+      "clones": 355,
+      "uniques": 172,
+      "combined": 527
     },
     {
       "name": "LeakPro",
@@ -27,9 +27,9 @@
     },
     {
       "name": "HelixCipher",
-      "clones": 33,
+      "clones": 34,
       "uniques": 25,
-      "combined": 58
+      "combined": 59
     },
     {
       "name": "mouse-jiggler",
