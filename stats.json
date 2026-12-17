@@ -1,9 +1,9 @@
 {
   "owner": "HelixCipher",
   "totalRepos": 28,
-  "totalClones": 763,
-  "totalUniques": 392,
-  "totalCombined": 1155,
+  "totalClones": 572,
+  "totalUniques": 374,
+  "totalCombined": 946,
   "downloads14d": 0,
   "downloadsTotal": 0,
   "repos": [
@@ -14,34 +14,34 @@
       "combined": 524
     },
     {
-      "name": "LeakPro",
-      "clones": 97,
-      "uniques": 10,
-      "combined": 107
-    },
-    {
-      "name": "LeakPro",
-      "clones": 97,
-      "uniques": 10,
-      "combined": 107
-    },
-    {
       "name": "HelixCipher",
-      "clones": 31,
-      "uniques": 22,
-      "combined": 53
-    },
-    {
-      "name": "mouse-jiggler",
-      "clones": 15,
-      "uniques": 15,
-      "combined": 30
+      "clones": 30,
+      "uniques": 21,
+      "combined": 51
     },
     {
       "name": "pages",
       "clones": 15,
       "uniques": 15,
       "combined": 30
+    },
+    {
+      "name": "E-commerce-Conversion-Prediction",
+      "clones": 13,
+      "uniques": 12,
+      "combined": 25
+    },
+    {
+      "name": "digiti-signum",
+      "clones": 12,
+      "uniques": 11,
+      "combined": 23
+    },
+    {
+      "name": "mouse-jiggler",
+      "clones": 11,
+      "uniques": 11,
+      "combined": 22
     }
   ]
 }
