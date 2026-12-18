@@ -1,35 +1,29 @@
 {
   "owner": "HelixCipher",
   "totalRepos": 28,
-  "totalClones": 572,
-  "totalUniques": 374,
-  "totalCombined": 946,
+  "totalClones": 513,
+  "totalUniques": 336,
+  "totalCombined": 849,
   "downloads14d": 0,
   "downloadsTotal": 0,
   "repos": [
     {
       "name": "clone-sweeper",
-      "clones": 353,
-      "uniques": 171,
-      "combined": 524
+      "clones": 316,
+      "uniques": 152,
+      "combined": 468
     },
     {
       "name": "HelixCipher",
-      "clones": 30,
-      "uniques": 21,
-      "combined": 51
-    },
-    {
-      "name": "pages",
-      "clones": 15,
-      "uniques": 15,
+      "clones": 18,
+      "uniques": 12,
       "combined": 30
     },
     {
       "name": "E-commerce-Conversion-Prediction",
-      "clones": 13,
-      "uniques": 12,
-      "combined": 25
+      "clones": 12,
+      "uniques": 11,
+      "combined": 23
     },
     {
       "name": "digiti-signum",
@@ -38,7 +32,13 @@
       "combined": 23
     },
     {
-      "name": "mouse-jiggler",
+      "name": "malware-classification",
+      "clones": 12,
+      "uniques": 11,
+      "combined": 23
+    },
+    {
+      "name": "digit-recognition",
       "clones": 11,
       "uniques": 11,
       "combined": 22
