@@ -3,40 +3,19 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 338,
+      "latestValue": 342,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 149,
+      "latestValue": 151,
       "color": "#60a5fa",
       "points": []
     },
     {
       "repo": "clone-sweeper",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "clones",
-      "latestValue": 18,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "uniques",
-      "latestValue": 12,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -64,27 +43,6 @@
       "points": []
     },
     {
-      "repo": "E-commerce-Conversion-Prediction",
-      "metric": "clones",
-      "latestValue": 12,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "E-commerce-Conversion-Prediction",
-      "metric": "uniques",
-      "latestValue": 11,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "E-commerce-Conversion-Prediction",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
       "repo": "digiti-signum",
       "metric": "clones",
       "latestValue": 12,
@@ -106,21 +64,63 @@
       "points": []
     },
     {
-      "repo": "malware-classification",
+      "repo": "Understanding-Data-Augmentation",
       "metric": "clones",
-      "latestValue": 12,
+      "latestValue": 11,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "malware-classification",
+      "repo": "Understanding-Data-Augmentation",
       "metric": "uniques",
       "latestValue": 11,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "malware-classification",
+      "repo": "Understanding-Data-Augmentation",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "clones",
+      "latestValue": 10,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "uniques",
+      "latestValue": 9,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "E-commerce-Conversion-Prediction",
+      "metric": "clones",
+      "latestValue": 9,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "E-commerce-Conversion-Prediction",
+      "metric": "uniques",
+      "latestValue": 8,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "E-commerce-Conversion-Prediction",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -131,40 +131,19 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 644,
+      "latestValue": 648,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 327,
+      "latestValue": 329,
       "color": "#60a5fa",
       "points": []
     },
     {
       "repo": "clone-sweeper",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "clones",
-      "latestValue": 40,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
-      "metric": "uniques",
-      "latestValue": 32,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "HelixCipher",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -192,69 +171,90 @@
       "points": []
     },
     {
-      "repo": "E-commerce-Conversion-Prediction",
+      "repo": "digiti-signum",
       "metric": "clones",
-      "latestValue": 35,
+      "latestValue": 12,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "E-commerce-Conversion-Prediction",
+      "repo": "digiti-signum",
       "metric": "uniques",
+      "latestValue": 11,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "digiti-signum",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "Understanding-Data-Augmentation",
+      "metric": "clones",
+      "latestValue": 11,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "Understanding-Data-Augmentation",
+      "metric": "uniques",
+      "latestValue": 11,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "Understanding-Data-Augmentation",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "clones",
+      "latestValue": 26,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "uniques",
+      "latestValue": 25,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "E-commerce-Conversion-Prediction",
+      "metric": "clones",
       "latestValue": 32,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "E-commerce-Conversion-Prediction",
+      "metric": "uniques",
+      "latestValue": 29,
       "color": "#60a5fa",
       "points": []
     },
     {
       "repo": "E-commerce-Conversion-Prediction",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "digiti-signum",
-      "metric": "clones",
-      "latestValue": 12,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "digiti-signum",
-      "metric": "uniques",
-      "latestValue": 11,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "digiti-signum",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "malware-classification",
-      "metric": "clones",
-      "latestValue": 12,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "malware-classification",
-      "metric": "uniques",
-      "latestValue": 11,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "malware-classification",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
       "points": []
     }
   ],
-  "monthRange": "2026-12 \u2192 2026-12",
+  "monthRange": "2026-01 \u2192 2026-12",
   "yearRange": "2026 \u2192 2026"
 }
