@@ -1,29 +1,23 @@
 {
   "owner": "HelixCipher",
   "totalRepos": 28,
-  "totalClones": 516,
-  "totalUniques": 306,
-  "totalCombined": 822,
+  "totalClones": 553,
+  "totalUniques": 323,
+  "totalCombined": 876,
   "downloads14d": 0,
   "downloadsTotal": 0,
   "repos": [
     {
       "name": "clone-sweeper",
-      "clones": 342,
-      "uniques": 151,
-      "combined": 493
+      "clones": 367,
+      "uniques": 157,
+      "combined": 524
     },
     {
       "name": "digiti-signum",
       "clones": 12,
       "uniques": 11,
       "combined": 23
-    },
-    {
-      "name": "podcast-retriever",
-      "clones": 10,
-      "uniques": 8,
-      "combined": 18
     },
     {
       "name": "digit-recognition",
@@ -42,6 +36,12 @@
       "clones": 9,
       "uniques": 8,
       "combined": 17
+    },
+    {
+      "name": "podcast-retriever",
+      "clones": 9,
+      "uniques": 7,
+      "combined": 16
     }
   ]
 }

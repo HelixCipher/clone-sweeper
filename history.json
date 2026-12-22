@@ -3,14 +3,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 342,
+      "latestValue": 367,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 151,
+      "latestValue": 157,
       "color": "#60a5fa",
       "points": []
     },
@@ -43,27 +43,6 @@
       "points": []
     },
     {
-      "repo": "podcast-retriever",
-      "metric": "clones",
-      "latestValue": 10,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "podcast-retriever",
-      "metric": "uniques",
-      "latestValue": 8,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "podcast-retriever",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
       "repo": "digit-recognition",
       "metric": "clones",
       "latestValue": 10,
@@ -121,6 +100,27 @@
     },
     {
       "repo": "malware-classification",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "clones",
+      "latestValue": 9,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "uniques",
+      "latestValue": 7,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -131,14 +131,14 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 648,
+      "latestValue": 673,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 329,
+      "latestValue": 335,
       "color": "#60a5fa",
       "points": []
     },
@@ -165,27 +165,6 @@
     },
     {
       "repo": "digiti-signum",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "podcast-retriever",
-      "metric": "clones",
-      "latestValue": 26,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "podcast-retriever",
-      "metric": "uniques",
-      "latestValue": 24,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "podcast-retriever",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -253,8 +232,29 @@
       "latestValue": 0,
       "color": "#f59e0b",
       "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "clones",
+      "latestValue": 25,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "uniques",
+      "latestValue": 23,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "podcast-retriever",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
     }
   ],
-  "monthRange": "2026-12 \u2192 2026-12",
+  "monthRange": "2026-01 \u2192 2026-12",
   "yearRange": "2026 \u2192 2026"
 }
