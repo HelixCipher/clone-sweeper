@@ -3,19 +3,40 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 367,
+      "latestValue": 378,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 157,
+      "latestValue": 161,
       "color": "#60a5fa",
       "points": []
     },
     {
       "repo": "clone-sweeper",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "digiti-signum",
+      "metric": "clones",
+      "latestValue": 14,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "digiti-signum",
+      "metric": "uniques",
+      "latestValue": 13,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "digiti-signum",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -43,21 +64,21 @@
       "points": []
     },
     {
-      "repo": "digiti-signum",
+      "repo": "digit-recognition",
       "metric": "clones",
       "latestValue": 13,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "digiti-signum",
+      "repo": "digit-recognition",
       "metric": "uniques",
       "latestValue": 12,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "digiti-signum",
+      "repo": "digit-recognition",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -85,42 +106,21 @@
       "points": []
     },
     {
-      "repo": "malware-classification",
+      "repo": "playwright-pixelscan",
       "metric": "clones",
       "latestValue": 10,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "malware-classification",
+      "repo": "playwright-pixelscan",
       "metric": "uniques",
-      "latestValue": 9,
+      "latestValue": 8,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "malware-classification",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "Convolutional-Neural-Networks-CNNs-from-scratch",
-      "metric": "clones",
-      "latestValue": 10,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "Convolutional-Neural-Networks-CNNs-from-scratch",
-      "metric": "uniques",
-      "latestValue": 9,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "Convolutional-Neural-Networks-CNNs-from-scratch",
+      "repo": "playwright-pixelscan",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -131,19 +131,40 @@
     {
       "repo": "clone-sweeper",
       "metric": "clones",
-      "latestValue": 673,
+      "latestValue": 684,
       "color": "#1f6feb",
       "points": []
     },
     {
       "repo": "clone-sweeper",
       "metric": "uniques",
-      "latestValue": 335,
+      "latestValue": 339,
       "color": "#60a5fa",
       "points": []
     },
     {
       "repo": "clone-sweeper",
+      "metric": "downloads",
+      "latestValue": 0,
+      "color": "#f59e0b",
+      "points": []
+    },
+    {
+      "repo": "digiti-signum",
+      "metric": "clones",
+      "latestValue": 14,
+      "color": "#1f6feb",
+      "points": []
+    },
+    {
+      "repo": "digiti-signum",
+      "metric": "uniques",
+      "latestValue": 13,
+      "color": "#60a5fa",
+      "points": []
+    },
+    {
+      "repo": "digiti-signum",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -171,21 +192,21 @@
       "points": []
     },
     {
-      "repo": "digiti-signum",
+      "repo": "digit-recognition",
       "metric": "clones",
       "latestValue": 13,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "digiti-signum",
+      "repo": "digit-recognition",
       "metric": "uniques",
       "latestValue": 12,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "digiti-signum",
+      "repo": "digit-recognition",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
@@ -213,42 +234,21 @@
       "points": []
     },
     {
-      "repo": "malware-classification",
+      "repo": "playwright-pixelscan",
       "metric": "clones",
-      "latestValue": 10,
+      "latestValue": 18,
       "color": "#1f6feb",
       "points": []
     },
     {
-      "repo": "malware-classification",
+      "repo": "playwright-pixelscan",
       "metric": "uniques",
-      "latestValue": 9,
+      "latestValue": 16,
       "color": "#60a5fa",
       "points": []
     },
     {
-      "repo": "malware-classification",
-      "metric": "downloads",
-      "latestValue": 0,
-      "color": "#f59e0b",
-      "points": []
-    },
-    {
-      "repo": "Convolutional-Neural-Networks-CNNs-from-scratch",
-      "metric": "clones",
-      "latestValue": 15,
-      "color": "#1f6feb",
-      "points": []
-    },
-    {
-      "repo": "Convolutional-Neural-Networks-CNNs-from-scratch",
-      "metric": "uniques",
-      "latestValue": 14,
-      "color": "#60a5fa",
-      "points": []
-    },
-    {
-      "repo": "Convolutional-Neural-Networks-CNNs-from-scratch",
+      "repo": "playwright-pixelscan",
       "metric": "downloads",
       "latestValue": 0,
       "color": "#f59e0b",
